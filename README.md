@@ -1,5 +1,4 @@
 # microbiome-analysis-workflows
-# Microbiome Analysis Workflows
 
 This repository contains selected workflows, scripts, and analytical approaches used in microbiome and health-related data analysis projects.
 
